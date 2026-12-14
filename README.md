@@ -1,4 +1,4 @@
-# eDukaan OCR – three approaches (shared `.venv`, key in `.env` as `Open_ai_key`)
+# three approaches (shared `.venv`, key in `.env` as `Open_ai_key`)
 
 | Folder | Approach | Port |
 |---|---|---|
